@@ -1,5 +1,6 @@
 Welcome to the vue-demo wiki!
 最近项目需要学习了以下vue和element，把一些技术实现做成了一个小demo，没样式和业务逻辑。
+参照：http://fcjyw.dlhitech.gov.cn/index.shtml
 # 功能一：布局
 布局采用element Container 布局容器来做的
 # 功能二：权限展示
